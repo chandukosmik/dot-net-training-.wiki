@@ -1,0 +1,6 @@
+
+The [dot net](http://kosmiktechnologies.com/dot-net-training-institutes-in-kukatpally/) is the innovation from Microsoft, on which all other Microsoft advances will be contingent upon in future. It is a noteworthy innovation change, presented by Microsoft, to get the market from the SUN's Java. Hardly any years back, Microsoft had just VC++ and VB to rival Java, however Java was getting the market quick. With the world depending increasingly on the Internet/Web and java related devices turning into the best decision for the web applications, Microsoft appeared to be loosing the fight. A huge number of developers moved to java from VC++ and VB. To recuperate the .advertise, .Microsoft reported .NET. 
+
+Yet, Microsoft has a great history of beginning late however getting up to speed rapidly. This is valid if there should arise an occurrence of .NET as well. Microsoft put their best men at work for a mystery extend called Next Generation Windows Services (NGWS)., under the immediate supervision of Mr. Bill Gates. 
+
+The result of the venture is the thing that we now know as [dot net](http://kosmiktechnologies.com/dot-net-training-institutes-in-kukatpally/). Despite the fact that .NET has obtained the vast majority of it's thoughts from Sun's J2EE, it has truly beated their rivals.
